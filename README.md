@@ -4,7 +4,7 @@ A relational database designed to manage **Mess Payments**, **Menu Details**, an
 
 ## 🗂️ Overview
 
-This project involves building a structured and optimized **Oracle SQL database** to efficiently handle daily operations in a college or institutional mess system.
+This project involves building a structured and optimized **MYSQL database** to efficiently handle daily operations in a college or institutional mess system.
 
 ## ⚙️ Features
 
