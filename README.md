@@ -14,7 +14,7 @@ This project involves building a structured and optimized **MYSQL database** to 
 
 ## 🛠️ Technologies Used
 
-- **Oracle SQL**
+- **MYSQL**
 - Relational database design
 - SQL (DDL & DML)
 
